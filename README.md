@@ -305,6 +305,7 @@ The following tools can be used to visualize genomic data or for constructing cu
 ## Database Access
 
 - [Entrez Direct: E-utilities on the UNIX command line](http://www.ncbi.nlm.nih.gov/books/NBK179288/) - UNIX command line tools to access NCBI's databases programmatically. Instructions to install and examples are found in the link.
+- [NewScience](https://newscience.ac/ai-designed-drugs) - Primary-source registry, open CC BY 4.0 datasets (Zenodo DOI 10.5281/zenodo.25650586), zero-dependency Python CLI/SDK (`newscience-bio`), OpenAPI 3.1, and 11-tool MCP server tracing 731 AI-accelerated biological and therapeutic programs across ClinicalTrials.gov v2, Europe PMC, and openFDA.
 
 ## Resources
 
